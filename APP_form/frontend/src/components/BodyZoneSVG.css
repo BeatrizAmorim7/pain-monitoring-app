@@ -1,0 +1,36 @@
+.body-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.body-zone-svg {
+  height: auto;
+}
+
+/* A zona de dor pulsa devagar para chamar a atenção */
+.body-zone-dor {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: body-zone-pulso 2.4s ease-in-out infinite;
+}
+
+@keyframes body-zone-pulso {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.6; }
+}
+
+.body-zone-label {
+  background: #fdecea;
+  color: #c62828;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 3px 12px;
+  border-radius: 999px;
+}
+
+.body-zone-label.vazio {
+  background: #eef2f6;
+  color: #6b7a8c;
+}
