@@ -17,7 +17,7 @@ Full-stack web app where patients record pain episodes and medication and follow
 - **Interactive dashboard** with a pain calendar, a body map, charts of the most frequent factors and symptoms, and a wellbeing score over time.
 - **Scheduled push notifications** that remind users to log their pain.
 
-**Tech stack:** React · Chart.js · Node.js · Express · PostgreSQL · OpenEHR · HL7 FHIR · Mirth Connect · Web Push
+**Tech stack:** React · Chart.js · Node.js · Express · PostgreSQL · OpenEHR · HL7 FHIR · Mirth Connect 
 
 ## Run locally
 
